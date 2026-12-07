@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#090a0f">
-  <meta name="description" content="马天成的小宇宙。出生在内蒙古，如今在德国读书，喜欢庄子、黑洞和美的事物。">
-  <title>马天成 · 我的小宇宙</title>
+  <meta name="description" content="马天成 — 探索智能、技术与世界。展示强化学习与手势识别项目，以及技术之外的哲学、回忆与个人世界。">
+  <title>马天成 · 探索智能、技术与世界</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
   <link rel="stylesheet" href="solar.css">
   <link rel="stylesheet" href="image-config.css">
   <link rel="stylesheet" href="home-hero.css">
+  <link rel="stylesheet" href="projects.css">
   <script src="solar.js" defer></script>
   <script type="module" src="guestbook.js"></script>
   <script type="module" src="vote.js"></script>
@@ -21,14 +22,43 @@
 <header class="masthead wrap">
   <a class="wordmark" href="#" aria-label="马天成的主页">TM<span class="orbit-dot">●</span></a>
   <a class="language-switch" href="index.html" hreflang="en" lang="en">English</a>
-  <span class="edition">我的小宇宙</span>
-  <nav aria-label="主导航"><a href="#about">关于我</a><a href="#zhuangzi" lang="zh-CN">逍遥游</a><a href="#school-memories">校园往事</a><a href="#essays">文史哲</a><a href="#future">未来 <span>↗</span></a></nav>
+  <span class="edition">让好奇心成为实践</span>
+  <nav aria-label="主导航"><a href="#projects">AI 项目</a><a href="#beyond">技术之外</a><a href="#about">关于我</a></nav>
 </header>
 <main id="main">
-  <section class="hero wrap" aria-labelledby="hero-title">
+  <section class="project-intro wrap" aria-labelledby="page-title">
+    <p class="intro-name">马天成<span class="name-separator" aria-hidden="true">/</span><span lang="en">Tiancheng Ma</span></p>
+    <h1 id="page-title" lang="en">Exploring Intelligence,<br>Technology and <em>the World.</em></h1>
+    <div class="intro-bottom"><p>探索智能如何运作。<br>也对技术之外的世界，保持好奇。</p><span>强化学习 · 计算机视觉</span></div>
+  </section>
+  <section id="projects" class="ai-projects wrap" aria-labelledby="projects-title">
+    <header class="projects-heading"><h2 id="projects-title" lang="en">My AI Projects<span class="orange">.</span></h2><p>做过的项目、实验，以及仍在探索的问题。</p></header>
+    <div class="project-grid">
+      <article class="project-card" aria-labelledby="gesture-title">
+        <div class="project-visual"><img src="assets/projects/hand-gesture.svg" width="640" height="280" alt="概念示意图：手部轮廓与连接的手势关键点"><span>计算机视觉</span></div>
+        <div class="project-body">
+          <p class="project-collaboration">视觉识别项目</p>
+          <h3 id="gesture-title">手势识别<br><span lang="en">Hand Gesture Recognition</span></h3>
+          <p>探索如何让计算机识别手势，将手部动作理解为一种输入方式。</p>
+          <ul class="project-tags" aria-label="项目主题"><li>计算机视觉</li><li>手势识别</li></ul>
+        </div>
+      </article>
+      <article class="project-card" aria-labelledby="td3-title">
+        <div class="project-visual"><img src="assets/projects/reacher.svg" width="640" height="280" alt="概念示意图：Reacher 环境中的双关节机械臂接近目标"><span>连续控制</span></div>
+        <div class="project-body">
+          <p class="project-status">正在探索中</p>
+          <h3 id="td3-title">Reacher 环境中的<br>TD3 算法改进</h3>
+          <p>在 Reacher 环境中探索 TD3 算法的改进，研究连续动作空间中的控制学习。</p>
+          <ul class="project-tags" aria-label="项目主题"><li>TD3</li><li>Reacher</li><li>强化学习</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="beyond" class="beyond-heading wrap" aria-labelledby="beyond-title"><p class="eyebrow">我的小宇宙，还有这些</p><h2 id="beyond-title" lang="en">Beyond technology<span class="orange">.</span></h2><p>人、哲学、回忆，以及那些让我始终好奇的美好事物。</p><nav aria-label="探索我的个人世界"><a href="#about">关于我</a><a href="#zhuangzi">逍遥游</a><a href="#school-memories">校园往事</a><a href="#essays">文史哲</a><a href="#future">未来</a></nav></section>
+  <section class="hero personal-hero wrap" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="eyebrow"><span class="status-dot"></span> 地球人 · 学生 · 还在成长</p>
-      <h1 id="hero-title">马天成<span class="orange">.</span><br><span class="chinese-name" lang="en">Tiancheng Ma</span></h1>
+      <h2 id="hero-title">我的小宇宙<span class="orange">.</span></h2>
       <p class="hero-line">我对世界充满好奇。<br>美的事物对我<br>有一种引力。</p>
       <p class="intro">我出生在内蒙古，22 岁来到德国，<br>现在在这里读书。<br><span lang="de">Das Leben ist ein ständiges Unterwegssein.</span></p>
       <a class="text-link" href="#about">走进我的轨道 <span>↘</span></a>

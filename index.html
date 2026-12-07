@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#090a0f">
-  <meta name="description" content="Tiancheng Ma — born in Inner Mongolia, studying in Germany. A personal universe of Zhuangzi, black holes, and beautiful things.">
-  <title>Tiancheng Ma · A Small Personal Universe</title>
+  <meta name="description" content="Tiancheng Ma — exploring intelligence, technology and the world. AI projects in reinforcement learning and hand gesture recognition, alongside a personal universe of ideas.">
+  <title>Tiancheng Ma · Intelligence, Technology &amp; the World</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
   <link rel="stylesheet" href="solar.css">
   <link rel="stylesheet" href="image-config.css">
   <link rel="stylesheet" href="home-hero.css">
+  <link rel="stylesheet" href="projects.css">
   <script src="solar.js" defer></script>
   <script type="module" src="guestbook.js"></script>
   <script type="module" src="vote.js"></script>
@@ -21,14 +22,43 @@
 <header class="masthead wrap">
   <a class="wordmark" href="#" aria-label="Tiancheng Ma home">TM<span class="orbit-dot">●</span></a>
   <a class="language-switch" href="index-zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
-  <span class="edition">A SMALL PERSONAL UNIVERSE</span>
-  <nav aria-label="Main navigation"><a href="#about">The human</a><a href="#zhuangzi" lang="zh-CN">逍遥游</a><a href="#school-memories">School memories</a><a href="#essays">Essays</a><a href="#future">The future <span>↗</span></a></nav>
+  <span class="edition">CURIOSITY IN PRACTICE</span>
+  <nav aria-label="Main navigation"><a href="#projects">My AI Projects</a><a href="#beyond">Beyond technology</a><a href="#about">About me</a></nav>
 </header>
 <main id="main">
-  <section class="hero wrap" aria-labelledby="hero-title">
+  <section class="project-intro wrap" aria-labelledby="page-title">
+    <p class="intro-name">Tiancheng Ma<span class="name-separator" aria-hidden="true">/</span><span lang="zh-CN">马天成</span></p>
+    <h1 id="page-title">Exploring Intelligence,<br>Technology and <em>the World.</em></h1>
+    <div class="intro-bottom"><p>Learning how intelligence works.<br>Staying curious about everything beyond it.</p><span>REINFORCEMENT LEARNING · COMPUTER VISION</span></div>
+  </section>
+  <section id="projects" class="ai-projects wrap" aria-labelledby="projects-title">
+    <header class="projects-heading"><h2 id="projects-title">My AI Projects<span class="orange">.</span></h2><p>Projects, experiments, and questions I’m still exploring.</p></header>
+    <div class="project-grid">
+      <article class="project-card" aria-labelledby="gesture-title">
+        <div class="project-visual"><img src="assets/projects/hand-gesture.svg" width="640" height="280" alt="Concept illustration of a hand with connected gesture landmarks"><span>COMPUTER VISION</span></div>
+        <div class="project-body">
+          <p class="project-collaboration">A project in visual recognition</p>
+          <h3 id="gesture-title">Hand Gesture<br>Recognition</h3>
+          <p>Exploring how a computer can recognize hand gestures and interpret movement as a form of input.</p>
+          <ul class="project-tags" aria-label="Topics"><li>Computer vision</li><li>Gesture recognition</li></ul>
+        </div>
+      </article>
+      <article class="project-card" aria-labelledby="td3-title">
+        <div class="project-visual"><img src="assets/projects/reacher.svg" width="640" height="280" alt="Concept illustration of a two-joint Reacher arm approaching a target"><span>CONTINUOUS CONTROL</span></div>
+        <div class="project-body">
+          <p class="project-status">Currently exploring</p>
+          <h3 id="td3-title">Rethinking TD3<br>in Reacher</h3>
+          <p>Exploring modifications to the TD3 algorithm in the Reacher environment, with a focus on learning continuous control.</p>
+          <ul class="project-tags" aria-label="Topics"><li>TD3</li><li>Reacher</li><li>Reinforcement learning</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="beyond" class="beyond-heading wrap" aria-labelledby="beyond-title"><p class="eyebrow">THE REST OF MY UNIVERSE</p><h2 id="beyond-title">Beyond technology<span class="orange">.</span></h2><p>People, philosophy, memories, and the beautiful things that keep me curious.</p><nav aria-label="Explore my personal universe"><a href="#about">The human</a><a href="#zhuangzi" lang="zh-CN">逍遥游</a><a href="#school-memories">School memories</a><a href="#essays">Essays</a><a href="#future">The future</a></nav></section>
+  <section class="hero personal-hero wrap" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="eyebrow"><span class="status-dot"></span> EARTHLING · STUDENT · WORK IN PROGRESS</p>
-      <h1 id="hero-title">Tiancheng<br>Ma<span class="orange">.</span> <span class="chinese-name" lang="zh-CN">马天成</span></h1>
+      <h2 id="hero-title">A small personal<br>universe<span class="orange">.</span></h2>
       <p class="hero-line">A curious mind.<br>A gravitational attraction<br>to beautiful things.</p>
       <p class="intro">Born in Inner Mongolia. At 22, I moved to Germany,<br>where I’m now studying.<br><span lang="de">Das Leben ist ein ständiges Unterwegssein.</span></p>
       <a class="text-link" href="#about">Enter my orbit <span>↘</span></a>

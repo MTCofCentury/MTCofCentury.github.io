@@ -1,6 +1,8 @@
-# Tiancheng Ma · A Small Personal Universe
+# Tiancheng Ma · Intelligence, Technology & the World
 
 马天成的个人网站。英语为主，庄子部分中文，另有少量德语。前台使用 HTML/CSS/JavaScript，无需构建，适合 GitHub Pages；私人投票记录使用独立的 Cloudflare Worker + D1 后台。
+
+首页现以技术与项目展示开篇：姓名 → Exploring Intelligence, Technology and the World → My AI Projects（手势识别与 TD3 两个项目）→ Beyond technology → 原有个人世界。中英文首页同步维护。项目专用样式在 `projects.css`，概念示意图在 `assets/projects/`；这些示意图不代表实验结果。TD3 项目标注为探索中。发布时需一并上传新增 CSS 和 SVG 文件。
 
 ## 预览
 
