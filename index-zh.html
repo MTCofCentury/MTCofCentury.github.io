@@ -3,18 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f4f1e9">
+  <meta name="theme-color" content="#090a0f">
   <meta name="description" content="马天成的小宇宙。出生在内蒙古，如今在德国读书，喜欢庄子、黑洞和美的事物。">
   <title>马天成 · 我的小宇宙</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
   <link rel="stylesheet" href="solar.css">
+  <link rel="stylesheet" href="image-config.css">
+  <link rel="stylesheet" href="home-hero.css">
   <script src="solar.js" defer></script>
   <script type="module" src="guestbook.js"></script>
   <script type="module" src="vote.js"></script>
 </head>
-<body>
+<body class="home-page">
 <a class="skip" href="#main">跳至正文</a>
 <header class="masthead wrap">
   <a class="wordmark" href="#" aria-label="马天成的主页">TM<span class="orbit-dot">●</span></a>
@@ -32,12 +34,8 @@
       <a class="text-link" href="#about">走进我的轨道 <span>↘</span></a>
     </div>
     <figure class="cosmos">
-      <div class="space" role="img" aria-label="黑洞艺术想象图，金色吸积盘环绕着暗色的事件视界">
-        <div class="stars"></div><div class="halo"></div><div class="disk disk-back"></div><div class="hole"></div><div class="disk disk-front"></div><div class="core-line"></div>
-        <span class="space-mark top">图 01 / 美的引力</span><span class="space-mark bottom">无需返程票。</span>
-        <div class="horizon-label">事件视界 <span>────</span></div>
-      </div>
-      <figcaption><span>01 — 那些令人无法抗拒的事物</span><span>艺术想象图</span></figcaption>
+      <div class="space space-photo" role="img" aria-label="黑洞与发光环带的 AI 艺术想象图"></div>
+      <figcaption><span>01 — 那些令人无法抗拒的事物</span><span>AI 艺术想象图</span></figcaption>
     </figure>
   </section>
   <section class="motto wrap" aria-label="个人座右铭">
@@ -116,7 +114,16 @@
 </form></div><div class="campaign-seal" aria-hidden="true"><span>马天成</span><strong>未来<br>市长?</strong><span>先学好德语</span><i>✳</i></div></section>
 <section id="saturn" class="unwritten wrap" aria-label="土星"><p class="eyebrow">07 / SATURN</p><h2>土星</h2><div class="unwritten-content"></div></section>
 <section id="uranus" class="unwritten wrap" aria-label="天王星"><p class="eyebrow">08 / URANUS</p><h2>天王星</h2><div class="unwritten-content"></div></section>
-<section id="neptune" class="unwritten wrap" aria-label="海王星"><p class="eyebrow">09 / NEPTUNE</p><h2>海王星</h2><div class="unwritten-content"></div></section>
+<section id="neptune" class="dreams wrap" aria-labelledby="dreams-title">
+  <header class="dreams-heading">
+    <p class="eyebrow">09 / 海王星 · 梦境与现实</p>
+    <h2 id="dreams-title">我们到底是在梦里<br>还是在现实里。</h2>
+  </header>
+  <div class="dream-preview">
+    <h3 id="dream-scenes-title"><a href="dream-scenes-zh.html">梦境中出现的场景</a></h3>
+    <p>走进梦里的风景。</p>
+  </div>
+</section>
   </div>
 </main>
 <footer class="wrap"><a class="wordmark" href="#">TM<span class="orbit-dot">●</span></a><p>还在成长，也依然好奇。</p><a href="#">回到这颗小蓝点 ↑</a><small>始编于丙午年（2026 年） · 网站仍在建设中。</small></footer>

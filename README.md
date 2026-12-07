@@ -4,7 +4,7 @@
 
 ## 预览
 
-直接打开 `index.html`，或者在此目录运行 `python -m http.server 4173`，访问 http://localhost:4173 。Google Fonts 需要联网；无法加载时使用系统字体。黑洞是 CSS 艺术表现，不是物理模拟。
+直接打开 `index.html`，或者在此目录运行 `python -m http.server 4173`，访问 http://localhost:4173 。Google Fonts 需要联网；无法加载时使用系统字体。黑洞与太阳使用 AI 生成的艺术想象图，不是实拍照片或物理模拟；两种版本的切换步骤见 `IMAGE-GUIDE.md`。
 
 ## 发布到 GitHub Pages
 

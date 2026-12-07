@@ -11,7 +11,7 @@
     ['future', 'jupiter', '木星', 'Jupiter', '政治 · 一场早早开跑的竞选', 'Politics · An extremely early campaign', '#c9a58d', 38],
     ['saturn', 'saturn', '土星', 'Saturn', '', '', '#dac99e', 31],
     ['uranus', 'uranus', '天王星', 'Uranus', '', '', '#9ad8dc', 25],
-    ['neptune', 'neptune', '海王星', 'Neptune', '', '', '#5b7fe0', 25],
+    ['neptune', 'neptune', '海王星', 'Neptune', '梦境与现实 · 梦境中出现的场景', 'Dreams & reality · Scenes from my dreams', '#5b7fe0', 25],
   ];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const mobile = matchMedia('(max-width: 767px)');
@@ -27,7 +27,7 @@
     section.classList.add('planet-section', `world-${body}`);
     section.style.setProperty('--planet-color', color);
     section.dataset.world = zh ? cn : en;
-    if (body !== 'sun') {
+    {
       const scene = document.createElement('div');
       scene.className = `planet-scene scene-${body}`;
       const backdrop = document.createElement('div');

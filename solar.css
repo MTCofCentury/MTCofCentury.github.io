@@ -153,6 +153,7 @@
 .planet-backdrop::before{content:"";position:absolute;inset:0;background-image:var(--scene-image);background-size:cover;background-position:var(--scene-position);transform:scaleX(var(--scene-direction));}
 .planet-backdrop::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#090a0f88,transparent 18%,transparent 84%,#090a0f99),linear-gradient(90deg,#090a0f22,transparent 65%)}
 .scene-mercury{--scene-image:url('assets/planets/mercury.webp');--scene-position:65% center}
+.scene-sun{--scene-image:var(--sun-image);--scene-position:70% center}
 .scene-venus{--scene-image:url('assets/planets/venus.webp')}
 .scene-earth{--scene-image:url('assets/planets/earth.webp')}
 .scene-mars{--scene-image:url('assets/planets/mars.webp');--scene-position:65% center}
@@ -172,4 +173,45 @@
  .scene-jupiter{--scene-position:32% center}.scene-neptune{--scene-position:27% center}.scene-uranus{--scene-position:72% center}
  .solar-journey .planet-scene .wisdom-translation{padding:20px}
  .solar-journey .planet-scene .memories-heading{padding:16px;background:#090a0f80;border-radius:12px}
+}
+
+/* The generated black-hole artwork keeps its full 16:9 composition. */
+.hero .space.space-photo{height:auto;aspect-ratio:16/9;width:100%;max-width:none;border-radius:4px;background-color:#030407;background-image:var(--black-hole-image);background-size:contain;background-repeat:no-repeat;background-position:center}
+@media(max-width:767px){.scene-sun{--scene-position:72% center}}
+
+/* Neptune: an expanding collection of dream scenes. */
+.dreams-heading{max-width:900px;margin-bottom:56px}
+.dreams-heading .eyebrow{color:#cad8ff}
+.dreams-heading h2{font-size:clamp(30px,4.5vw,60px);line-height:1.5;margin:20px 0 0;text-wrap:balance}
+.dream-preview{max-width:720px;padding:28px;background:#080f24c9;border:1px solid #c6d8ff33;border-radius:16px}
+.dream-preview h3{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px);font-weight:400;line-height:1.5;margin:0}
+.dream-preview h3 a{display:inline-block;padding:8px 0;text-decoration:underline;text-decoration-color:#a9bff0;text-underline-offset:8px;text-decoration-thickness:1px}
+.dream-preview h3 a:hover{color:#c6d8ff}
+.dream-preview p{font-size:16px;color:#d5def2;margin:12px 0 0}
+.dream-gallery{width:100%;max-width:1100px;padding:28px;background:#080f24c9;border:1px solid #c6d8ff33;border-radius:16px}
+.dream-gallery h3{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px);font-weight:400;line-height:1.5;margin:0 0 24px;color:#f2f3f7}
+.dream-entry{margin:0}
+.dream-entry+.dream-entry{margin-top:36px;padding-top:36px;border-top:1px solid #c6d8ff33}
+.dream-photo{display:block;border-radius:8px;overflow:hidden}
+.dream-photo img{display:block;width:100%;height:auto}
+.dream-entry figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:18px;font-size:14px;color:#d5def2}
+.dream-entry time{margin-left:12px;font-variant-numeric:tabular-nums;color:#f2f3f7}
+.dream-entry figcaption a{text-decoration:underline;text-underline-offset:4px}
+.dream-entry a:focus-visible{outline-color:#c6d8ff}
+.dream-page{min-height:100vh;--ink:#f2f3f7;--paper:#090f20;--muted:#c5cfe4;--line:#c6d8ff33;--orange:#c6d8ff;background:radial-gradient(ellipse at 100% 0,#1a3466,transparent 65%),#090f20;color:var(--ink)}
+.dream-page .skip{background:#090f20;color:#f2f3f7}
+.dream-scenes-page{max-width:1100px;padding-top:64px;padding-bottom:80px}
+.dream-scenes-heading{margin-bottom:40px}
+.dream-scenes-heading .eyebrow{font-size:14px;color:#cad8ff}
+.dream-scenes-heading h1{font-family:var(--serif);font-size:clamp(32px,5vw,60px);line-height:1.35;letter-spacing:0;margin:20px 0}
+.dream-scenes-heading>p:not(.eyebrow){font-size:18px;color:var(--muted)}
+.dream-page .masthead nav{font-size:14px}
+@media(max-width:767px){
+ .dreams-heading{margin-bottom:32px}
+ .dream-preview{padding:20px}
+ .dream-scenes-page{padding-top:36px;padding-bottom:48px}
+ .dream-scenes-heading{margin-bottom:28px}
+ .dream-gallery{padding:16px;border-radius:12px}
+ .dream-gallery h3{margin-bottom:18px}
+ .dream-entry figcaption{padding-top:14px}
 }
