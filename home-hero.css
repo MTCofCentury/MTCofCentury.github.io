@@ -1,0 +1,110 @@
+/* Homepage only: the black hole and the text share one continuous space. */
+.home-page {
+  --paper: #090a0f;
+  --ink: #f0f1f5;
+  --muted: #b7bdca;
+  --line: rgba(255,255,255,.14);
+  --orange: #e0b184;
+  background: var(--paper);
+  color: var(--ink);
+}
+.home-page .masthead {
+  position: relative;
+  z-index: 3;
+  min-height: 108px;
+  border-bottom-color: rgba(255,255,255,.12);
+}
+.home-page .masthead nav { font-size: 14px; gap: 24px; }
+.home-page .masthead .edition { font-size: 11px; }
+.home-page .language-switch { border-color: #ffffff3d; }
+.home-page .skip:focus { z-index: 10; }
+.home-page .hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: none;
+  min-height: max(820px,100svh);
+  margin-top: -108px;
+  padding: 164px max(6%,calc((100% - 1320px)/2)) 100px;
+  overflow: hidden;
+  background: #000;
+}
+.home-page .hero-copy {
+  position: relative;
+  z-index: 1;
+  width: min(46%,590px);
+  text-shadow: 0 2px 24px #000b;
+}
+.home-page .hero .eyebrow { font-size: 12px; letter-spacing: .16em; color: #bfc6d4; }
+.home-page .hero h1 { font-size: clamp(72px,7.6vw,112px); }
+.home-page .hero-line { font-size: clamp(25px,2.2vw,32px); line-height: 1.5; }
+.home-page .hero .intro { font-size: 16px; max-width: 470px; line-height: 1.85; }
+.home-page .hero .text-link { font-size: 15px; border-color: #e0b18488; }
+.home-page .hero .cosmos { position: absolute; inset: 0; margin: 0; pointer-events: none; }
+.home-page .hero .space.space-photo {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background-color: #000;
+  background-image: var(--black-hole-image);
+  background-size: cover;
+  background-position: 64% center;
+}
+.home-page .hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(90deg,#0009 0%,#0004 35%,transparent 60%),
+    linear-gradient(180deg,#0003,transparent 24%,transparent 78%,#090a0f);
+}
+.home-page .cosmos figcaption {
+  position: absolute;
+  z-index: 1;
+  right: max(6%,calc((100% - 1320px)/2));
+  bottom: 34px;
+  margin: 0;
+  color: #bdc3cf;
+  font-size: 12px;
+  gap: 24px;
+}
+.home-page .cosmos figcaption span:last-child { font-size: 11px; letter-spacing: .12em; }
+.home-page .motto { padding-top: 72px; padding-bottom: 72px; border-top: 0; }
+.home-page .motto-note { font-size: 11px; line-height: 1.9; }
+.home-page footer { background: #090a0f; }
+
+@media (min-width:768px) and (max-width:1100px) {
+  .home-page .hero-copy { width: 52%; }
+  .home-page .hero h1 { font-size: clamp(66px,8vw,88px); }
+  .home-page .hero .space.space-photo { background-position: 68% center; }
+  .home-page .masthead nav { gap: 15px; font-size: 12px; }
+}
+@media (max-width:767px) {
+  .home-page .masthead { min-height: 108px; height: auto; flex-wrap: wrap; padding: 14px 0; gap: 10px 18px; }
+  .home-page .masthead .edition { display: none; }
+  .home-page .masthead nav { width: 100%; margin: 0; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap; font-size: 12px; }
+  .home-page .hero { margin-top: 0; min-height: 100svh; padding: 32px 6% 96px; display: block; }
+  .home-page .hero-copy { width: 100%; max-width: 560px; }
+  .home-page .hero .eyebrow { font-size: 10px; letter-spacing: .1em; flex-wrap: wrap; }
+  .home-page .hero h1 { font-size: clamp(58px,13vw,82px); letter-spacing: -2px; margin: 24px 0; }
+  .home-page .hero .chinese-name { font-size: 20px; letter-spacing: 3px; }
+  .home-page .hero .space.space-photo {
+    background-size: auto 440px;
+    background-position: right 160px;
+  }
+  .home-page .hero::after { background: linear-gradient(180deg,#090a0f 0%,transparent 13%,transparent 37%,#000b 57%,#000 84%,#090a0f); }
+  .home-page .hero-line { margin-top: 310px; font-size: 25px; }
+  .home-page .hero .intro { font-size: 16px; max-width: 100%; }
+  .home-page .hero .intro br { display: initial; }
+  .home-page .cosmos figcaption { left: 6%; right: 6%; bottom: 30px; flex-wrap: wrap; gap: 4px 16px; font-size: 10px; }
+  .home-page .cosmos figcaption span:last-child { font-size: 10px; }
+  .home-page .motto { padding-top: 40px; padding-bottom: 48px; }
+}

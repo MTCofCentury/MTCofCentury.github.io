@@ -1,0 +1,6 @@
+/* 图片版本开关：将文件名中的 v1 改为 v2 即可，中英文首页共用。
+   太阳与黑洞可以分别选择版本；不要改变量名。 */
+:root {
+  --sun-image: url('assets/celestial/sun-v1.webp');
+  --black-hole-image: url('assets/celestial/black-hole-v1.webp');
+}
